@@ -3,7 +3,7 @@
   "version": "0.3.0",
   "displayName": "GroveGames.Haptics",
   "description": "Haptic feedback with intensity, sharpness and duration for .NET and Unity, with iOS and Android devices",
-  "unity": "2022.3",
+  "unity": "6000.7",
   "documentationUrl": "https://github.com/grovegs/Haptics",
   "changelogUrl": "https://github.com/grovegs/Haptics/releases",
   "licensesUrl": "https://github.com/grovegs/Haptics/blob/main/LICENSE",
