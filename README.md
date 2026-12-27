@@ -1,11 +1,11 @@
 # GroveGames.Haptics
 
+Haptic feedback and vibration in C# for Unity and .NET, with intensity, sharpness and duration on iOS and Android.
+
 [![Build Status](https://github.com/grovegs/Haptics/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Haptics/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Haptics/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Haptics/actions/workflows/checks.yml)
 [![NuGet](https://img.shields.io/nuget/v/GroveGames.Haptics)](https://www.nuget.org/packages/GroveGames.Haptics)
 [![Latest Release](https://img.shields.io/github/v/release/grovegs/Haptics)](https://github.com/grovegs/Haptics/releases/latest)
-
-Haptic feedback with intensity, sharpness and duration for .NET and Unity, with iOS and Android devices
 
 ## Features
 
@@ -43,20 +43,20 @@ player.SetEnabled(false);
 ### Installation
 
 1. Install the core package via [NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity):
-   - Open Window > NuGet > Manage NuGet Packages
-   - Search for `GroveGames.Haptics` and install
+    - Open Window > NuGet > Manage NuGet Packages
+    - Search for `GroveGames.Haptics` and install
 
 2. Add the Unity package via Git URL:
-   - Open Package Manager (Window > Package Manager)
-   - Click "+" > "Add package from git URL"
-   - Enter: `https://github.com/grovegs/Haptics.git?path=src/GroveGames.Haptics.Unity/Packages/com.grovegames.haptics`
+    - Open Package Manager (Window > Package Manager)
+    - Click "+" > "Add package from git URL"
+    - Enter: `https://github.com/grovegs/Haptics.git?path=src/GroveGames.Haptics.Unity/Packages/com.grovegames.haptics`
 
 3. Create a `csc.rsp` file in your `Assets/` directory with the following content to enable C# 10 features:
 
-   ```text
-   -langversion:10
-   -nullable:enable
-   ```
+    ```text
+    -langversion:10
+    -nullable:enable
+    ```
 
 ### Usage
 

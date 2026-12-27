@@ -26,8 +26,8 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>Haptic feedback with intensity, sharpness and duration for .NET and Unity, with iOS and Android devices</Description>
-    <PackageTags>haptics;vibration;feedback;mobile;unity</PackageTags>
+    <Description>Haptic feedback and vibration in C# for Unity and .NET, with intensity, sharpness and duration on iOS and Android.</Description>
+    <PackageTags>haptics;haptic-feedback;vibration;mobile;unity;gamedev</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
