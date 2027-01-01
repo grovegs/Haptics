@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Haptics;
+namespace GroveGames.Haptics;
 
 public interface IHapticPlayer
 {
