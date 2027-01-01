@@ -1,4 +1,4 @@
-﻿namespace GroveGames.Haptics.Tests;
+namespace GroveGames.Haptics.Tests;
 
 public sealed class HapticPlayerTests
 {
