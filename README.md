@@ -1,6 +1,6 @@
 # GroveGames.Haptics
 
-One call for haptic feedback on iOS and Android, with control over intensity, sharpness and duration. C# for Unity, with an engine-free .NET core.
+One call for haptic feedback on iOS and Android, with control over intensity, sharpness and duration. C# for Unity.
 
 [![Build Status](https://github.com/grovegs/Haptics/actions/workflows/release.yml/badge.svg)](https://github.com/grovegs/Haptics/actions/workflows/release.yml)
 [![Checks](https://github.com/grovegs/Haptics/actions/workflows/checks.yml/badge.svg)](https://github.com/grovegs/Haptics/actions/workflows/checks.yml)

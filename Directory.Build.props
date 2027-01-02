@@ -26,7 +26,7 @@
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>Icon.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <Description>One call for haptic feedback on iOS and Android, with control over intensity, sharpness and duration. C# for Unity, with an engine-free .NET core.</Description>
+    <Description>One call for haptic feedback on iOS and Android, with control over intensity, sharpness and duration. C# for Unity.</Description>
     <PackageTags>haptics;haptic-feedback;vibration;mobile;unity;gamedev</PackageTags>
   </PropertyGroup>
 
